@@ -1,4 +1,4 @@
-// -------- IR Sensor Pins --------
+
 int irFront = 9;  // connect IR sensor output to pin 9
 
 // -------- L293D Pins --------
